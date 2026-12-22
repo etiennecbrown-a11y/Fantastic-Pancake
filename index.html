@@ -273,6 +273,7 @@
 
         /* Sections */
         section {
+            scroll-margin-top: 6rem;
             margin-bottom: 5rem;
         }
 
@@ -317,6 +318,10 @@
 
         /* Bio */
         .bio {
+            text-align: justify;
+            -webkit-hyphens: auto;
+            hyphens: auto;
+            hyphenate-limit-chars: 7 3 3;
             font-size: 1.1rem;
             line-height: 1.8;
             margin-bottom: 1.5rem;
@@ -605,6 +610,12 @@
 
             .logo {
                 font-size: 0.85rem;
+            }
+
+            .bio {
+                text-align: left;
+                -webkit-hyphens: manual;
+                hyphens: manual;
             }
 
             .hero-content {
