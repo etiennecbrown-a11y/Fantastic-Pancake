@@ -177,7 +177,7 @@
 
         /* Hero section */
         .hero {
-            padding: 4rem 0 6rem;
+            padding: 2.5rem 0 4rem;
             border-bottom: 1px solid var(--color-border);
             margin-bottom: 4rem;
         }
@@ -419,10 +419,60 @@
             color: var(--color-text-muted);
         }
 
+        /* News */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .news-item {
+            padding-top: 1rem;
+            border-top: 2px solid var(--color-accent);
+        }
+
+        .news-title {
+            font-weight: 600;
+            line-height: 1.4;
+            margin-bottom: 0.5rem;
+        }
+
+        .news-title a {
+            color: var(--color-text);
+            text-decoration: underline;
+            text-decoration-color: var(--color-text-muted);
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
+
+        .news-title a:hover {
+            color: var(--color-accent);
+            text-decoration-color: currentColor;
+        }
+
+        .news-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--color-text-muted);
+        }
+
+        /* Earlier teaching */
+        .more summary {
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            color: var(--color-accent);
+            cursor: pointer;
+            margin: 1.5rem 0;
+        }
+
+        .more h3:first-of-type {
+            margin-top: 1.5rem;
+        }
+
         /* Contact */
         .contact-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 1.5rem;
             margin-top: 1.5rem;
         }
@@ -589,7 +639,8 @@
                 padding: 2rem 0 4rem;
             }
 
-            .contact-grid {
+            .contact-grid,
+            .news-grid {
                 grid-template-columns: 1fr;
             }
         }
@@ -650,6 +701,27 @@
             </div>
         </div>
 
+        <section id="news">
+            <div class="section-label"><span class="lang-en">News</span><span class="lang-fr">Actualités</span></div>
+            <div class="news-grid">
+                <div class="news-item">
+                    <div class="contact-item-label"><span class="lang-en">New book</span><span class="lang-fr">Nouveau livre</span></div>
+                    <p class="news-title"><a href="https://www.routledge.com/Philosophy-of-Free-Speech-An-Introduction/Satta-Brown-Messina/p/book/9781041009634" target="_blank" rel="noopener"><em>Philosophy of Free Speech: An Introduction</em></a></p>
+                    <p class="news-text"><span class="lang-en">Edited with Mark Satta and J.P. Messina. Out with Routledge on February 12, 2027.</span><span class="lang-fr">Codirigé avec Mark Satta et J.P. Messina. Parution chez Routledge le 12 février 2027.</span></p>
+                </div>
+                <div class="news-item">
+                    <div class="contact-item-label"><span class="lang-en">Conference</span><span class="lang-fr">Conférence</span></div>
+                    <p class="news-title"><a href="https://www.philmod.org/conferences" target="_blank" rel="noopener"><span class="lang-en">Philosophy of Content Moderation, 2027</span><span class="lang-fr">Philosophie de la modération de contenu, 2027</span></a></p>
+                    <p class="news-text"><span class="lang-en">Cumberland Lodge, Windsor, June 7-8, 2027. The call for abstracts is on PhilMod.org.</span><span class="lang-fr">Cumberland Lodge, Windsor, 7 et 8 juin 2027. L'appel à communications est sur PhilMod.org.</span></p>
+                </div>
+                <div class="news-item">
+                    <div class="contact-item-label"><span class="lang-en">Article</span><span class="lang-fr">Article</span></div>
+                    <p class="news-title"><a href="https://link.springer.com/article/10.1007/s10677-026-10535-1" target="_blank" rel="noopener">Democracy Needs Reach</a></p>
+                    <p class="news-text"><span class="lang-en">On political equality and algorithmic recommendation, in <em>Ethical Theory and Moral Practice</em> (2026).</span><span class="lang-fr">Sur l'égalité politique et la recommandation algorithmique, dans <em>Ethical Theory and Moral Practice</em> (2026).</span></p>
+                </div>
+            </div>
+        </section>
+
         <section id="about">
             <div class="section-label">
                 <span class="lang-en">About</span>
@@ -686,10 +758,10 @@
                 <em><a href="https://philpapers.org/rec/BROMJC-2" target="_blank" rel="noopener">Moral Judgement: An Introduction Through Anglo-American, German and French Philosophy</a></em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Bloomsbury <span class="year">(2022)</span>
             </div>
             <div class="publication">
-                Mark Satta, Étienne Brown <span class="lang-en">and</span><span class="lang-fr">et</span> J.P. Messina <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Philosophy of Free Speech: An Introduction</em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2027)</span>
+                Mark Satta, Étienne Brown <span class="lang-en">and</span><span class="lang-fr">et</span> J.P. Messina <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em><a href="https://www.routledge.com/Philosophy-of-Free-Speech-An-Introduction/Satta-Brown-Messina/p/book/9781041009634" target="_blank" rel="noopener">Philosophy of Free Speech: An Introduction</a></em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2027)</span>
             </div>
             <div class="publication">
-                Alain Renaut, Étienne Brown, Marie-Pauline Chartron <span class="lang-en">and</span><span class="lang-fr">et</span> Geoffroy Lauvau <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Inégalités entre globalisation et particularisation</em>. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
+                Alain Renaut, Étienne Brown, Marie-Pauline Chartron <span class="lang-en">and</span><span class="lang-fr">et</span> Geoffroy Lauvau <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em><a href="https://sup.sorbonne-universite.fr/catalogue/philosophie-et-sciences-sociales/philosophies/inegalites" target="_blank" rel="noopener">Inégalités entre globalisation et particularisation</a></em>. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
             </div>
 
             <h3><span class="lang-en">Journal Articles</span><span class="lang-fr">Articles</span></h3>
@@ -744,7 +816,7 @@
                 <a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003134749-32/reason-anything-étienne-brown" target="_blank" rel="noopener">The Only Reason to Do Anything: Online Trolling as the Deceptive Disruption of Joint Action</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> C. Fox <span class="lang-en">and</span><span class="lang-fr">et</span> J. Saunders <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>The Routledge Handbook of Philosophy and Media Ethics</em>, p. 330-341. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2024)</span>
             </div>
             <div class="publication">
-                Faire mienne la loi: remarques sur l'idéalisme métaéthique d'Alain Renaut. <span class="lang-en">In</span><span class="lang-fr">Dans</span> G. Lauvau <span class="lang-en">and</span><span class="lang-fr">et</span> L. K. Sosoe <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Trajectoire de l'humanisme moderne</em>, p. 119-130. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>L'Harmattan <span class="year">(2023)</span>
+                Faire mienne la loi: remarques sur l'idéalisme métaéthique d'Alain Renaut. <span class="lang-en">In</span><span class="lang-fr">Dans</span> G. Lauvau <span class="lang-en">and</span><span class="lang-fr">et</span> L. K. Sosoe <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em><a href="https://www.editions-harmattan.fr/catalogue/livre/trajectoire-de-lhumanisme-moderne/1671" target="_blank" rel="noopener">Trajectoire de l'humanisme moderne</a></em>, p. 119-130. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>L'Harmattan <span class="year">(2023)</span>
             </div>
             <div class="publication">
                 <a href="https://philpapers.org/rec/BRORTS-12" target="_blank" rel="noopener">Regulating the Spread of Online Misinformation</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> M. Hannon <span class="lang-en">and</span><span class="lang-fr">et</span> J. de Ridder <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>The Routledge Handbook of Political Epistemology</em>, p. 214-225. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2021)</span>
@@ -753,13 +825,13 @@
                 <a href="https://philpapers.org/rec/BROCEI-6" target="_blank" rel="noopener">Civic Education in the Post-Truth Era: Intellectual Virtues and the Epistemic Threats of Social Media</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> C. Macleod <span class="lang-en">and</span><span class="lang-fr">et</span> C. Tappolet <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Philosophical Perspectives on Moral and Civic Education</em>, p. 45-67. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2019)</span>
             </div>
             <div class="publication">
-                Émotions négatives et justice sociale. <span class="lang-en">In</span><span class="lang-fr">Dans</span> P. Savidan <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Dictionnaire des inégalités et de la justice sociale</em>, p. 454-461. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses universitaires de France <span class="year">(2018)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> C. Tappolet</span>
+                Émotions négatives et justice sociale. <span class="lang-en">In</span><span class="lang-fr">Dans</span> P. Savidan <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em><a href="https://www.puf.com/dictionnaire-des-inegalites-et-de-la-justice-sociale" target="_blank" rel="noopener">Dictionnaire des inégalités et de la justice sociale</a></em>, p. 454-461. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses universitaires de France <span class="year">(2018)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> C. Tappolet</span>
             </div>
             <div class="publication">
-                Justice ethnoculturelle et autodétermination : le cas des Autochtones du Canada. <span class="lang-en">In</span><span class="lang-fr">Dans</span> A. Renaut et al. <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Inégalités entre globalisation et particularisation</em>, p. 487-504. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
+                Justice ethnoculturelle et autodétermination : le cas des Autochtones du Canada. <span class="lang-en">In</span><span class="lang-fr">Dans</span> A. Renaut et al. <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em><a href="https://sup.sorbonne-universite.fr/catalogue/philosophie-et-sciences-sociales/philosophies/inegalites" target="_blank" rel="noopener">Inégalités entre globalisation et particularisation</a></em>, p. 487-504. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
             </div>
             <div class="publication">
-                Une justice au-delà des tribunaux ? Finalités et enjeux des Commissions vérité et réconciliation. <span class="lang-en">In</span><span class="lang-fr">Dans</span> K. Andrieu <span class="lang-en">and</span><span class="lang-fr">et</span> G. Lauvau <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Quelle justice pour les peuples en transition ?</em>, p. 223-236. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2014)</span>
+                Une justice au-delà des tribunaux ? Finalités et enjeux des Commissions vérité et réconciliation. <span class="lang-en">In</span><span class="lang-fr">Dans</span> K. Andrieu <span class="lang-en">and</span><span class="lang-fr">et</span> G. Lauvau <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em><a href="https://sup.sorbonne-universite.fr/catalogue/philosophie-et-sciences-sociales/philosophies/quelle-justice-pour-les-peuples-en-transition" target="_blank" rel="noopener">Quelle justice pour les peuples en transition ?</a></em>, p. 223-236. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2014)</span>
             </div>
 
             <h3><span class="lang-en">Selected Public Engagement</span><span class="lang-fr">Interventions publiques (sélection)</span></h3>
@@ -803,6 +875,8 @@
                 <div class="course">Problems in Contemporary Political Philosophy: Political Freedom <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
             </div>
 
+            <details class="more">
+                <summary><span class="lang-en">Earlier teaching</span><span class="lang-fr">Enseignement antérieur</span></summary>
             <h3>San José State University</h3>
             <div class="course-group">
                 <div class="course">Ethics of Artificial Intelligence <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
@@ -833,6 +907,7 @@
             <div class="course-group">
                 <div class="course"><span class="lang-en">Philosophy, Culture, and Society</span><span class="lang-fr">Philosophie, culture et société</span> <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
             </div>
+            </details>
         </section>
 
         <section id="contact">
