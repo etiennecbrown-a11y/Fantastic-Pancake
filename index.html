@@ -1,19 +1,42 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Étienne Brown — Philosophy</title>
-    <meta name="description" content="Étienne Brown is an Associate Professor of Philosophy at the University of Ottawa, specializing in political philosophy, ethics, and the philosophy of technology.">
+    <title>Étienne Brown — Philosophy, University of Ottawa</title>
+    <meta name="description" content="Étienne Brown is an Associate Professor of Philosophy at the University of Ottawa working on political philosophy, free speech, content moderation and the ethics of AI.">
     
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://etiennebrown.com/">
-    <meta property="og:title" content="Étienne Brown — Philosophy">
-    <meta property="og:description" content="Associate Professor of Philosophy at the University of Ottawa. Research on political philosophy, ethics, and the philosophy of technology.">
+    <meta property="og:title" content="Étienne Brown — Philosophy, University of Ottawa">
+    <meta property="og:description" content="Étienne Brown is an Associate Professor of Philosophy at the University of Ottawa working on political philosophy, free speech, content moderation and the ethics of AI.">
     <meta property="og:locale" content="en_CA">
     <meta property="og:locale:alternate" content="fr_CA">
     
+    <meta property="og:image" content="https://etiennebrown.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Étienne Brown">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://etiennebrown.com/">
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Étienne Brown",
+        "url": "https://etiennebrown.com/",
+        "image": "https://etiennebrown.com/etienne-brown.jpg",
+        "jobTitle": "Associate Professor of Philosophy",
+        "worksFor": {"@type": "CollegeOrUniversity", "name": "University of Ottawa", "url": "https://www.uottawa.ca/"},
+        "knowsAbout": ["Political philosophy", "Philosophy of technology", "Free speech", "Content moderation", "Ethics of artificial intelligence"],
+        "knowsLanguage": ["en", "fr"],
+        "sameAs": ["https://philpeople.org/profiles/etienne-brown", "https://uniweb.uottawa.ca/view/profile/members/6799", "https://www.linkedin.com/in/étienne-brown-ba533a54/"]
+    }
+    </script>
+
     <!-- Favicon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>É</text></svg>">
     
@@ -23,25 +46,25 @@
     
     <style>
         :root {
-            --color-bg: #fdf8f3;
-            --color-bg-alt: #f5f0eb;
-            --color-text: #1a1a1a;
-            --color-text-muted: #666666;
-            --color-accent: #1e3a5f;
-            --color-accent-hover: #2a4a73;
-            --color-border: #e0ddd8;
+            --color-bg: #f8f9f5;
+            --color-bg-alt: #edf0e7;
+            --color-text: #1c211a;
+            --color-text-muted: #596253;
+            --color-accent: #2f4a2c;
+            --color-accent-hover: #1e331c;
+            --color-border: #d6dccd;
             --font-sans: 'Inter', -apple-system, sans-serif;
             --font-mono: 'JetBrains Mono', monospace;
         }
 
         [data-theme="dark"] {
-            --color-bg: #0d1520;
-            --color-bg-alt: #152030;
-            --color-text: #e8edf2;
-            --color-text-muted: #7a8a9a;
-            --color-accent: #c8d6e5;
+            --color-bg: #141a13;
+            --color-bg-alt: #1d251b;
+            --color-text: #ecefe6;
+            --color-text-muted: #9aa692;
+            --color-accent: #c3d3b1;
             --color-accent-hover: #ffffff;
-            --color-border: #253545;
+            --color-border: #313c2e;
         }
 
         * {
@@ -170,7 +193,7 @@
             width: 100%;
             height: auto;
             border-radius: 8px;
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 8px 30px rgba(28, 33, 26, 0.18);
         }
 
         .hero-label {
@@ -302,7 +325,7 @@
         .bio a {
             color: var(--color-accent);
             text-decoration: none;
-            border-bottom: 1px solid transparent;
+            border-bottom: 1px solid var(--color-text-muted);
             transition: border-color 0.2s ease;
         }
 
@@ -343,12 +366,20 @@
 
         .publication a {
             color: var(--color-text);
-            text-decoration: none;
-            transition: color 0.2s ease;
+            text-decoration: underline;
+            text-decoration-color: var(--color-text-muted);
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+            transition: color 0.2s ease, text-decoration-color 0.2s ease;
         }
 
         .publication a:hover {
             color: var(--color-accent);
+            text-decoration-color: currentColor;
+        }
+
+        .publication em a {
+            color: inherit;
         }
 
         .publication em {
@@ -538,6 +569,7 @@
             }
 
             .hero-links {
+                flex-wrap: wrap;
                 justify-content: center;
             }
 
@@ -589,7 +621,7 @@
                 <li><a href="#contact"><span class="lang-en">Contact</span><span class="lang-fr">Contact</span></a></li>
             </ul>
             <div class="toggles">
-                <button class="toggle-btn" onclick="toggleLanguage()" aria-label="Toggle language">
+                <button class="toggle-btn" onclick="toggleLanguage()" aria-label="Passer au français">
                     <span class="lang-en">FR</span><span class="lang-fr">EN</span>
                 </button>
             </div>
@@ -614,7 +646,7 @@
                         <a href="CV-E-Brown-FR.docx" class="hero-link lang-fr" download>Télécharger le CV</a>
                     </div>
                 </div>
-                <img src="etienne-brown.png" alt="Étienne Brown" class="hero-photo">
+                <img src="etienne-brown.jpg" alt="Étienne Brown" class="hero-photo" width="768" height="1056">
             </div>
         </div>
 
@@ -625,20 +657,21 @@
             </div>
             <p class="bio lang-en">
                 I'm a philosopher interested in technology and democracy. My work sits at the intersection of political philosophy, ethics, and the philosophy of technology, with a current focus on the normative implications of social media platform policy, artificial intelligence and the digital public sphere. I investigate the democratic implications of online speech governance, the philosophical foundations of content moderation and algorithmic curation, and the ethical and political challenges posed by large language models.
-            <p class="bio lang-en">
-                I am the founder and co-organizer of <a href="https://philmod.org" target="_blank">PhilMod.org</a>, a community of academic researchers and technology professionals interested in the ethics of social media platform policy. I am also a faculty member at the Centre for Law, Technology and Democracy (UOttawa), a Senior Research Associate at the Digital Speech Lab (University College London), and a Senior Research Associate at the African Institute for Epistemology and Philosophy of Science (University of Johannesburg).
             </p>
             <p class="bio lang-en">
-                I received my Ph.D. from the Université Paris-Sorbonne and held postdoctoral fellowships at the Oxford Uehiro Institute and the Centre de recherche en éthique at the Université de Montréal. Before joining the University of Ottawa, I was Associate Professor at San José State University, in California.
+                I am the founder and co-organizer of <a href="https://philmod.org" target="_blank">PhilMod.org</a>, a community of academic researchers and technology professionals interested in the ethics of social media platform policy. Our next conference takes place at Cumberland Lodge, Windsor, on June 7-8, 2027 (<a href="https://www.philmod.org/conferences" target="_blank" rel="noopener">call for abstracts</a>). I am also a faculty member at the Centre for Law, Technology and Society (University of Ottawa), a Senior Research Associate at the Digital Speech Lab (University College London), and a Senior Research Associate at the African Institute for Epistemology and Philosophy of Science (ACEPS, University of Johannesburg).
+            </p>
+            <p class="bio lang-en">
+                I received my Ph.D. from the Université Paris-Sorbonne and held postdoctoral fellowships at the Oxford Uehiro Institute and the Centre de recherche en éthique at the Université de Montréal. Before joining the University of Ottawa, I was Associate Professor at San José State University, in California. In 2026, I was named Emerging Researcher of the Year by the Faculty of Arts of the University of Ottawa.
             </p>
             <p class="bio lang-fr">
                 Je suis un philosophe qui s'intéresse au rapport entre technologie et démocratie. Mes recherches se situent à l'intersection de la philosophie politique, de l'éthique et de la philosophie de la technologie. Je m'intéresse actuellement aux implications normatives des politiques des plateformes de médias sociaux, de l'intelligence artificielle et de la sphère publique numérique. J'étudie plus précisément les implications démocratiques de la gouvernance de l'expression en ligne, les fondements philosophiques de la modération de contenu et de la curation algorithmique, et les défis éthiques et politiques posés par les grands modèles de langage.
             </p>
             <p class="bio lang-fr">
-                Je suis le fondateur et co-organisateur de <a href="https://philmod.org" target="_blank">PhilMod.org</a>, une communauté de chercheurs universitaires et de professionnels de la technologie intéressés par l'éthique des politiques des plateformes de médias sociaux. Je suis également chercheur associé au Centre de recherche en droit, technologie et société (UOttawa), au Digital Speech Lab de l'University College de Londres (UCL) et à l'African Institute for Epistemology and Philosophy (ACEPS) de l'Université de Johannesbourg.
+                Je suis le fondateur et co-organisateur de <a href="https://philmod.org" target="_blank">PhilMod.org</a>, une communauté de chercheurs universitaires et de professionnels de la technologie intéressés par l'éthique des politiques des plateformes de médias sociaux. Notre prochaine conférence aura lieu à Cumberland Lodge, à Windsor, les 7 et 8 juin 2027 (<a href="https://www.philmod.org/conferences" target="_blank" rel="noopener">appel à communications</a>). Je suis également membre du corps professoral du Centre de recherche en droit, technologie et société (Université d'Ottawa), ainsi que chercheur associé principal au Digital Speech Lab (University College London) et à l'African Institute for Epistemology and Philosophy of Science (ACEPS, Université de Johannesburg).
             </p>
             <p class="bio lang-fr">
-                J'ai obtenu mon doctorat à l'Université Paris-Sorbonne et j'ai effectué des stages postdoctoraux à l'Institut Uehiro de l'Université d'Oxford et au Centre de recherche en éthique de l'Université de Montréal. Avant d'être recruté par l'Université d'Ottawa, j'étais professeur agrégé à la San José State University, en Californie.
+                J'ai obtenu mon doctorat à l'Université Paris-Sorbonne et j'ai effectué des stages postdoctoraux à l'Institut Uehiro de l'Université d'Oxford et au Centre de recherche en éthique de l'Université de Montréal. Avant d'être recruté par l'Université d'Ottawa, j'étais professeur agrégé à la San José State University, en Californie. En 2026, la Faculté des arts de l'Université d'Ottawa m'a nommé chercheur émergent de l'année.
             </p>
         </section>
 
@@ -647,103 +680,109 @@
                 <span class="lang-en">Publications</span>
                 <span class="lang-fr">Publications</span>
             </div>
-            
+
             <h3><span class="lang-en">Books</span><span class="lang-fr">Livres</span></h3>
             <div class="publication">
-                <em>Moral Judgement: An Introduction Through Anglo-American, German and French Philosophy</em>. London: Rowman & Littlefield International <span class="year">(2022)</span>
+                <em><a href="https://philpapers.org/rec/BROMJC-2" target="_blank" rel="noopener">Moral Judgement: An Introduction Through Anglo-American, German and French Philosophy</a></em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Bloomsbury <span class="year">(2022)</span>
             </div>
             <div class="publication">
-                Mark Satta, Étienne Brown, and J.P. Messina (Eds.), <em>Philosophy of Free Speech: An Introduction</em>. London: Routledge <span class="year">(Forthcoming)</span>
+                Mark Satta, Étienne Brown <span class="lang-en">and</span><span class="lang-fr">et</span> J.P. Messina <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Philosophy of Free Speech: An Introduction</em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2027)</span>
             </div>
             <div class="publication">
-                Alain Renaut, Étienne Brown, Marie-Pauline Chartron, and Geoffroy Lauvau (Eds.), <em>Inégalités entre globalisation et particularisation</em>. Paris: Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
+                Alain Renaut, Étienne Brown, Marie-Pauline Chartron <span class="lang-en">and</span><span class="lang-fr">et</span> Geoffroy Lauvau <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Inégalités entre globalisation et particularisation</em>. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
             </div>
 
             <h3><span class="lang-en">Journal Articles</span><span class="lang-fr">Articles</span></h3>
             <div class="publication">
-                <a href="https://link.springer.com/article/10.1007/s10677-026-10535-1">Democracy Needs Reach: Political Equality, Online Speech, and Algorithmic Recommendation</a>. <em>Ethical Theory and Moral Practice</em> <span class="year">(2026)</span>
+                <a href="https://link.springer.com/article/10.1007/s10677-026-10535-1" target="_blank" rel="noopener">Democracy Needs Reach: Political Equality, Online Speech, and Algorithmic Recommendation</a>. <em>Ethical Theory and Moral Practice</em> 29: 433-449 <span class="year">(2026)</span>
             </div>
             <div class="publication">
-                <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9036574F37705334A97932BC309AC53C/S2053447725100092a.pdf/recommended-selves-authenticity-and-algorithmic-filtering.pdf">Recommended Selves: Authenticity and Algorithmic Filtering</a>. <em>Journal of the American Philosophical Association</em> <span class="year">(2025)</span>
+                <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9036574F37705334A97932BC309AC53C/S2053447725100092a.pdf/recommended-selves-authenticity-and-algorithmic-filtering.pdf" target="_blank" rel="noopener">Recommended Selves: Authenticity and Algorithmic Filtering</a>. <em>Journal of the American Philosophical Association</em> 12(1): 15-34 <span class="year">(2025)</span>
             </div>
             <div class="publication">
-                <a href="https://link.springer.com/article/10.1007/s44204-025-00300-z">Santa, Socials, and Secrets: Hard Cases for Epistemic Rights</a>. <em>Asian Journal of Philosophy</em> 4(74) <span class="year">(2025)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Rebecca Chan</span>
+                <a href="https://link.springer.com/article/10.1007/s44204-025-00300-z" target="_blank" rel="noopener">Santa, Socials, and Secrets: Hard Cases for Epistemic Rights</a>. <em>Asian Journal of Philosophy</em> 4(74) <span class="year">(2025)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Rebecca Chan</span>
             </div>
             <div class="publication">
-                <a href="https://philpapers.org/rec/BROFSA-5">Free Speech and the Legal Prohibition of Fake News</a>. <em>Social Theory & Practice</em> 49(1): 29-55 <span class="year">(2023)</span>
+                <a href="https://philpapers.org/rec/BROFSA-5" target="_blank" rel="noopener">Free Speech and the Legal Prohibition of Fake News</a>. <em>Social Theory &amp; Practice</em> 49(1): 29-55 <span class="year">(2023)</span>
             </div>
             <div class="publication">
-                Disagreement, Epistemic Paralysis and the Legitimacy of Technocracy. <em>Critical Review</em> 32(1-3): 62-84 <span class="year">(2020)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Zoe Phillips Williams</span>
+                <a href="https://philpapers.org/rec/BRODEP" target="_blank" rel="noopener">Disagreement, Epistemic Paralysis and the Legitimacy of Technocracy</a>. <em>Critical Review</em> 32(1-3): 62-84 <span class="year">(2020)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Zoe Phillips Williams</span>
             </div>
             <div class="publication">
-                <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7EAEDC4F3AC9F44E4061391FFAAD2F00/S1369415420000047a.pdf/kants-doctrine-of-the-highest-good-a-theologico-political-interpretation.pdf">Kant's Doctrine of the Highest Good: A Theologico-Political Interpretation</a>. <em>Kantian Review</em> 25(2): 193-217 <span class="year">(2020)</span>
+                <a href="https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7EAEDC4F3AC9F44E4061391FFAAD2F00/S1369415420000047a.pdf/kants-doctrine-of-the-highest-good-a-theologico-political-interpretation.pdf" target="_blank" rel="noopener">Kant's Doctrine of the Highest Good: A Theologico-Political Interpretation</a>. <em>Kantian Review</em> 25(2): 193-217 <span class="year">(2020)</span>
             </div>
             <div class="publication">
-                Political Liberalism and the False Neutrality Objection. <em>Critical Review of International Social and Political Philosophy</em> 23(7): 874-893 <span class="year">(2020)</span>
+                <a href="https://philpapers.org/rec/BROPLA-7" target="_blank" rel="noopener">Political Liberalism and the False Neutrality Objection</a>. <em>Critical Review of International Social and Political Philosophy</em> 23(7): 874-893 <span class="year">(2020)</span>
             </div>
             <div class="publication">
-                <a href="https://philpapers.org/rec/BROFNA-2">'Fake News' and Conceptual Ethics</a>. <em>Journal of Ethics and Social Philosophy</em> 16(2): 144-154 <span class="year">(2019)</span>
+                <a href="https://philpapers.org/rec/BROFNA-2" target="_blank" rel="noopener">'Fake News' and Conceptual Ethics</a>. <em>Journal of Ethics and Social Philosophy</em> 16(2): 144-154 <span class="year">(2019)</span>
             </div>
             <div class="publication">
-                Propaganda, Misinformation and the Epistemic Value of Democracy. <em>Critical Review</em> 30(3-4): 194-218 <span class="year">(2018)</span>
+                <a href="https://doi.org/10.1080/08913811.2018.1575007" target="_blank" rel="noopener">Propaganda, Misinformation and the Epistemic Value of Democracy</a>. <em>Critical Review</em> 30(3-4): 194-218 <span class="year">(2018)</span>
             </div>
             <div class="publication">
-                Kantian Constructivism and the Normativity of Practical Identities. <em>Dialogue: Canadian Philosophical Review</em> 57(3): 571-590 <span class="year">(2018)</span>
+                <a href="https://doi.org/10.1017/S0012217318000240" target="_blank" rel="noopener">Kantian Constructivism and the Normativity of Practical Identities</a>. <em>Dialogue: Canadian Philosophical Review</em> 57(3): 571-590 <span class="year">(2018)</span>
             </div>
             <div class="publication">
-                Aristotelian Virtue Ethics and the Normativity Challenge. <em>Dialogue: Canadian Philosophical Review</em> 55(1): 131-150 <span class="year">(2016)</span>
+                <a href="https://philpapers.org/rec/BROAVE-2" target="_blank" rel="noopener">Aristotelian Virtue Ethics and the Normativity Challenge</a>. <em>Dialogue: Canadian Philosophical Review</em> 55(1): 131-150 <span class="year">(2016)</span>
             </div>
             <div class="publication">
-                Les inégalités ethnoculturelles après les théories de la justice. <em>Revue de métaphysique et de morale</em> 91: 377-398 <span class="year">(2016)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> A. Renaut, G. Lauvau <span class="lang-en">and</span><span class="lang-fr">et</span> M.-P. Chartron</span>
+                <a href="https://philpapers.org/rec/RENLIE" target="_blank" rel="noopener">Les inégalités ethnoculturelles après les théories de la justice</a>. <em>Revue de métaphysique et de morale</em> 91: 377-398 <span class="year">(2016)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> A. Renaut, G. Lauvau <span class="lang-en">and</span><span class="lang-fr">et</span> M.-P. Chartron</span>
             </div>
 
             <h3><span class="lang-en">Book Chapters</span><span class="lang-fr">Chapitres de livres</span></h3>
             <div class="publication">
-                Speaking Through Algorithms: Free Speech and Artificial Intelligence from a Philosophical Perspective. In M. Satta, É. Brown, and J.P. Messina, <em>Philosophy of Free Speech: An Introduction</em>. London: Routledge <span class="year">(Forthcoming)</span>
+                Preliminaries for a Philosophy of Free Speech. <span class="lang-en">In</span><span class="lang-fr">Dans</span> M. Satta, É. Brown <span class="lang-en">and</span><span class="lang-fr">et</span> J.P. Messina <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Philosophy of Free Speech: An Introduction</em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(<span class="lang-en">Forthcoming</span><span class="lang-fr">À paraître</span>)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Mark Satta <span class="lang-en">and</span><span class="lang-fr">et</span> J.P. Messina</span>
             </div>
             <div class="publication">
-                <a href="https://philpapers.org/rec/BROTAS-17">Trust and Safety as Philosophical Practice</a>. In M. L. Daniel et al. (Eds.), <em>Trust, Safety and the Internet We Share</em>. London: Routledge <span class="year">(2026)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Zoe Phillips Williams</span>
+                Free Speech and Artificial Intelligence. <span class="lang-en">In</span><span class="lang-fr">Dans</span> M. Satta, É. Brown <span class="lang-en">and</span><span class="lang-fr">et</span> J.P. Messina <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Philosophy of Free Speech: An Introduction</em>. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(<span class="lang-en">Forthcoming</span><span class="lang-fr">À paraître</span>)</span>
             </div>
             <div class="publication">
-                <a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003134749-32/reason-anything-étienne-brown">The Only Reason to Do Anything: Online Trolling as the Deceptive Disruption of Joint Action</a>. In C. Fox and J. Saunders, <em>Routledge Handbook of Philosophy and Media Ethics</em> <span class="year">(2024)</span>
+                <a href="https://philpapers.org/rec/BROTAS-17" target="_blank" rel="noopener">Trust and Safety as Philosophical Practice</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> M. L. Daniel et al. <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Trust, Safety and the Internet We Share: Multistakeholder Insights</em>, p. 32-40. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2026)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Zoe Phillips Williams</span>
             </div>
             <div class="publication">
-                Faire mienne la loi: remarques sur l'idéalisme métaéthique d'Alain Renaut. In G. Lauvau and L. K. Sosoe, <em>Trajectoire de l'humanisme moderne</em>. Paris: L'Harmattan <span class="year">(2023)</span>
+                <a href="https://www.taylorfrancis.com/chapters/edit/10.4324/9781003134749-32/reason-anything-étienne-brown" target="_blank" rel="noopener">The Only Reason to Do Anything: Online Trolling as the Deceptive Disruption of Joint Action</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> C. Fox <span class="lang-en">and</span><span class="lang-fr">et</span> J. Saunders <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>The Routledge Handbook of Philosophy and Media Ethics</em>, p. 330-341. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2024)</span>
             </div>
             <div class="publication">
-                Regulating the Spread of Online Misinformation. In M. Hannon and J. de Ridder, <em>Routledge Handbook of Political Epistemology</em> <span class="year">(2021)</span>
+                Faire mienne la loi: remarques sur l'idéalisme métaéthique d'Alain Renaut. <span class="lang-en">In</span><span class="lang-fr">Dans</span> G. Lauvau <span class="lang-en">and</span><span class="lang-fr">et</span> L. K. Sosoe <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Trajectoire de l'humanisme moderne</em>, p. 119-130. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>L'Harmattan <span class="year">(2023)</span>
             </div>
             <div class="publication">
-                Civic Education in the Post-Truth Era: Intellectual Virtues and the Epistemic Threats of Social Media. In C. Macleod and C. Tappolet, <em>Philosophical Perspectives on Moral and Civic Education</em>. London: Routledge <span class="year">(2019)</span>
+                <a href="https://philpapers.org/rec/BRORTS-12" target="_blank" rel="noopener">Regulating the Spread of Online Misinformation</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> M. Hannon <span class="lang-en">and</span><span class="lang-fr">et</span> J. de Ridder <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>The Routledge Handbook of Political Epistemology</em>, p. 214-225. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2021)</span>
             </div>
             <div class="publication">
-                Émotions négatives et justice sociale. In P. Savidan, <em>Dictionnaire des inégalités et de la justice sociale</em>. Paris: PUF <span class="year">(2018)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> C. Tappolet</span>
+                <a href="https://philpapers.org/rec/BROCEI-6" target="_blank" rel="noopener">Civic Education in the Post-Truth Era: Intellectual Virtues and the Epistemic Threats of Social Media</a>. <span class="lang-en">In</span><span class="lang-fr">Dans</span> C. Macleod <span class="lang-en">and</span><span class="lang-fr">et</span> C. Tappolet <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Philosophical Perspectives on Moral and Civic Education</em>, p. 45-67. <span class="lang-en">London: </span><span class="lang-fr">Londres&nbsp;: </span>Routledge <span class="year">(2019)</span>
             </div>
             <div class="publication">
-                Justice ethnoculturelle et autodétermination: le cas des Autochtones du Canada. In A. Renaut et al., <em>Inégalités entre globalisation et particularisation</em>. Paris: PUPS <span class="year">(2016)</span>
+                Émotions négatives et justice sociale. <span class="lang-en">In</span><span class="lang-fr">Dans</span> P. Savidan <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Dictionnaire des inégalités et de la justice sociale</em>, p. 454-461. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses universitaires de France <span class="year">(2018)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> C. Tappolet</span>
             </div>
             <div class="publication">
-                Une justice au-delà des tribunaux? Finalités et enjeux des Commissions vérité et réconciliation. In K. Andrieu and G. Lauvau, <em>Quelle justice pour les peuples en transition?</em> Paris: PUPS <span class="year">(2014)</span>
+                Justice ethnoculturelle et autodétermination : le cas des Autochtones du Canada. <span class="lang-en">In</span><span class="lang-fr">Dans</span> A. Renaut et al. <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Inégalités entre globalisation et particularisation</em>, p. 487-504. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2016)</span>
+            </div>
+            <div class="publication">
+                Une justice au-delà des tribunaux ? Finalités et enjeux des Commissions vérité et réconciliation. <span class="lang-en">In</span><span class="lang-fr">Dans</span> K. Andrieu <span class="lang-en">and</span><span class="lang-fr">et</span> G. Lauvau <span class="lang-en">(Eds.)</span><span class="lang-fr">(dir.)</span>, <em>Quelle justice pour les peuples en transition ?</em>, p. 223-236. <span class="lang-en">Paris: </span><span class="lang-fr">Paris&nbsp;: </span>Presses de l'Université Paris-Sorbonne <span class="year">(2014)</span>
             </div>
 
             <h3><span class="lang-en">Selected Public Engagement</span><span class="lang-fr">Interventions publiques (sélection)</span></h3>
             <div class="publication">
-                <a href="https://www.ledevoir.com/opinion/idees/et-si-on-proposait-aux-etudiants-un-contrat-sur-les-usages-permis-et-interdits-de-lia">Et si on proposait aux étudiants un contrat sur les usages permis et interdits de l'IA?</a>. <em>Le Devoir</em> <span class="year">(2026)</span>
+                <a href="https://blog.apaonline.org/2026/07/20/free-to-speak-not-to-listen-freedom-of-expression-in-the-age-of-ai-chatbots/" target="_blank" rel="noopener">Free to Speak, Not to Listen: Freedom of Expression in the Age of AI Chatbots</a>. <em>Blog of the APA</em> <span class="year">(2026)</span>
             </div>
             <div class="publication">
-                <a href="https://blog.apaonline.org/2025/08/26/the-democratic-perils-of-hidden-moderation/">The Democratic Perils of Hidden Moderation</a>. <em>APA Research Blog</em> <span class="year">(2025)</span>
+                <a href="https://www.ledevoir.com/opinion/libre-opinion/952041/si-on-proposait-etudiants-contrat-usages-permis-interdits-ia" target="_blank" rel="noopener">Et si on proposait aux étudiants un contrat sur les usages permis et interdits de l'IA ?</a> <em>Le Devoir</em> <span class="year">(2026)</span>
             </div>
             <div class="publication">
-                <a href="https://www.ledevoir.com/opinion/idees/831775/idees-facebook-instagram-haine-coulera-bientot-comme-long-fleuve-tranquille">Sur Facebook et Instagram, la haine coulera bientôt comme un long fleuve tranquille</a>. <em>Le Devoir</em> <span class="year">(2025)</span>
+                <a href="https://blog.apaonline.org/2025/08/26/the-democratic-perils-of-hidden-moderation/" target="_blank" rel="noopener">The Democratic Perils of Hidden Moderation</a>. <em>Blog of the APA</em> <span class="year">(2025)</span>
             </div>
             <div class="publication">
-                <a href="https://www.ledevoir.com/opinion/idees/787454/idees-la-silicon-valley-a-besoin-d-un-organisme-de-reglementation-independant">La Silicon Valley a besoin d'un organisme de réglementation indépendant</a>. <em>Le Devoir</em> <span class="year">(2023)</span>
+                <a href="https://www.ledevoir.com/opinion/idees/831775/idees-facebook-instagram-haine-coulera-bientot-comme-long-fleuve-tranquille" target="_blank" rel="noopener">Sur Facebook et Instagram, la haine coulera bientôt comme un long fleuve tranquille</a>. <em>Le Devoir</em> <span class="year">(2025)</span>
             </div>
             <div class="publication">
-                <a href="https://www.newsweek.com/alternatives-facebook-taking-big-out-big-tech-opinion-1684348">Alternatives to Facebook: Taking the 'Big' Out of 'Big Tech'</a>. <em>Newsweek</em> <span class="year">(2022)</span>
+                <a href="https://www.ledevoir.com/opinion/idees/787454/idees-la-silicon-valley-a-besoin-d-un-organisme-de-reglementation-independant" target="_blank" rel="noopener">La Silicon Valley a besoin d'un organisme de réglementation indépendant</a>. <em>Le Devoir</em> <span class="year">(2023)</span>
             </div>
             <div class="publication">
-                <a href="https://www.thestar.com/opinion/contributors/2021/11/19/facebook-is-creating-a-new-digital-divide.html">Facebook is Creating a New Digital Divide</a>. <em>Toronto Star</em> <span class="year">(2021)</span>
+                <a href="https://www.newsweek.com/alternatives-facebook-taking-big-out-big-tech-opinion-1684348" target="_blank" rel="noopener">Alternatives to Facebook: Taking the 'Big' Out of 'Big Tech'</a>. <em>Newsweek</em> <span class="year">(2022)</span> <span class="coauthor"><span class="lang-en">with</span><span class="lang-fr">avec</span> Chelsea Thompto</span>
+            </div>
+            <div class="publication">
+                <a href="https://www.thestar.com/opinion/contributors/2021/11/19/facebook-is-creating-a-new-digital-divide-one-that-separates-anglophones-from-users-who-do-not-speak-english.html" target="_blank" rel="noopener">Facebook is Creating a New Digital Divide</a>. <em>Toronto Star</em> <span class="year">(2021)</span>
             </div>
         </section>
 
@@ -753,14 +792,15 @@
                 <span class="lang-fr">Enseignement</span>
             </div>
             
-           <h3><span class="lang-en">University of Ottawa</span><span class="lang-fr">Université d'Ottawa</span></h3>
-                <div class="course"> Political Philosophy of AI and Information Technologies <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
-                <div class="course"> Graduate Pro-Seminar <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
-                <div class="course"> Éthique <span class="course-level">(<span class="lang-en">Lower-Division</span><span class="lang-fr">Premier cycle </span>)</span></div>
-                <div class="course"> Philosophie politique contemporaine <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
-                <div class="course"> Théories françaises de la démocratie <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
-                <div class="course"> Théories éthiques contemporaines <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
-                <div class="course"> Problems in Contemporary Political Philosophy: Political Freedom <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
+            <h3><span class="lang-en">University of Ottawa</span><span class="lang-fr">Université d'Ottawa</span></h3>
+            <div class="course-group">
+                <div class="course">The Political Philosophy of Digital Platforms and AI <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
+                <div class="course">Séminaire d'intégration / Integration Seminar <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
+                <div class="course">Éthique <span class="course-level">(<span class="lang-en">Lower-Division</span><span class="lang-fr">Premier cycle</span>)</span></div>
+                <div class="course">Philosophie politique contemporaine <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
+                <div class="course">Théories françaises de la démocratie <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
+                <div class="course">Théories éthiques contemporaines <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
+                <div class="course">Problems in Contemporary Political Philosophy: Political Freedom <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
             </div>
 
             <h3>San José State University</h3>
@@ -779,19 +819,19 @@
 
             <h3>Université de Montréal</h3>
             <div class="course-group">
-                <div class="course">Philosophie du droit <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
+                <div class="course"><span class="lang-en">Philosophy of Law</span><span class="lang-fr">Philosophie du droit</span> <span class="course-level">(<span class="lang-en">Upper-Division</span><span class="lang-fr">Premier cycle avancé</span>)</span></div>
             </div>
 
             <h3>Université Paris-Sorbonne</h3>
             <div class="course-group">
-                <div class="course">Philosophie politique contemporaine <span class="course-level">(<span class="lang-en">Undergraduate</span><span class="lang-fr">Premier cycle</span>)</span></div>
-                <div class="course">Histoire de la pensée politique <span class="course-level">(<span class="lang-en">Undergraduate</span><span class="lang-fr">Premier cycle</span>)</span></div>
-                <div class="course">Méthodologie et pensée critique <span class="course-level">(<span class="lang-en">Undergraduate</span><span class="lang-fr">Premier cycle</span>)</span></div>
+                <div class="course"><span class="lang-en">Contemporary Political Philosophy</span><span class="lang-fr">Philosophie politique contemporaine</span> <span class="course-level">(<span class="lang-en">Undergraduate</span><span class="lang-fr">Premier cycle</span>)</span></div>
+                <div class="course"><span class="lang-en">History of Political Thought</span><span class="lang-fr">Histoire de la pensée politique</span> <span class="course-level">(<span class="lang-en">Undergraduate</span><span class="lang-fr">Premier cycle</span>)</span></div>
+                <div class="course"><span class="lang-en">Methodology and Critical Thinking</span><span class="lang-fr">Méthodologie et pensée critique</span> <span class="course-level">(<span class="lang-en">Undergraduate</span><span class="lang-fr">Premier cycle</span>)</span></div>
             </div>
 
             <h3><span class="lang-en">Université Panthéon-Assas (Law School)</span><span class="lang-fr">Université Panthéon-Assas (Faculté de droit)</span></h3>
             <div class="course-group">
-                <div class="course">Culture générale <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
+                <div class="course"><span class="lang-en">Philosophy, Culture, and Society</span><span class="lang-fr">Philosophie, culture et société</span> <span class="course-level">(<span class="lang-en">Graduate</span><span class="lang-fr">Cycles supérieurs</span>)</span></div>
             </div>
         </section>
 
@@ -806,21 +846,21 @@
                 <div class="contact-item">
                     <div class="contact-item-label"><span class="lang-en">Office</span><span class="lang-fr">Bureau</span></div>
                     <span class="lang-en">Desmarais Building, Room 8104</span>
-                    <span class="lang-fr">Pavillon Desmarais, pièce 8104</span>
+                    <span class="lang-fr">Pavillon Desmarais, bureau 8104</span>
                 </div>
                 <div class="contact-item">
                     <div class="contact-item-label"><span class="lang-en">Address</span><span class="lang-fr">Adresse</span></div>
                     <span class="lang-en">Department of Philosophy, University of Ottawa</span>
                     <span class="lang-fr">Département de philosophie, Université d'Ottawa</span><br>
-                    55 Laurier Ave. East, Ottawa, ON K1N 6N5
+                    <span class="lang-en">55 Laurier Ave. East, Ottawa, ON K1N 6N5</span><span class="lang-fr">55, avenue Laurier Est, Ottawa (Ontario) K1N 6N5</span>
                 </div>
             </div>
             
             <div class="profile-links">
-                <a href="https://uniweb.uottawa.ca/view/profile/members/6799" target="_blank" class="profile-link">uOttawa</a>
-                <a href="https://philpeople.org/profiles/etienne-brown" target="_blank" class="profile-link">PhilPeople</a>
-                <a href="https://philmod.org" target="_blank" class="profile-link">PhilMod</a>
-                <a href="https://www.linkedin.com/in/étienne-brown-ba533a54/" target="_blank" class="profile-link">LinkedIn</a>
+                <a href="https://uniweb.uottawa.ca/view/profile/members/6799" target="_blank" rel="noopener" class="profile-link">uOttawa</a>
+                <a href="https://philpeople.org/profiles/etienne-brown" target="_blank" rel="noopener" class="profile-link">PhilPeople</a>
+                <a href="https://philmod.org" target="_blank" rel="noopener" class="profile-link">PhilMod</a>
+                <a href="https://www.linkedin.com/in/étienne-brown-ba533a54/" target="_blank" rel="noopener" class="profile-link">LinkedIn</a>
             </div>
             
             <a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="back-to-top">
@@ -834,31 +874,33 @@
     </footer>
 
     <script>
-        function toggleLanguage() {
-            const html = document.documentElement;
-            const currentLang = html.getAttribute('lang');
-            const newLang = currentLang === 'en' ? 'fr' : 'en';
-            html.setAttribute('lang', newLang);
-            
-            // Update page title
-            document.title = newLang === 'en' 
-                ? 'Étienne Brown — Philosophy' 
-                : 'Étienne Brown — Philosophie';
-            
-            // Save preference
-            localStorage.setItem('preferredLang', newLang);
+        const TITLES = {
+            en: 'Étienne Brown — Philosophy, University of Ottawa',
+            fr: "Étienne Brown — Philosophie, Université d'Ottawa"
+        };
+        const DESCRIPTIONS = {
+            en: "Étienne Brown is an Associate Professor of Philosophy at the University of Ottawa working on political philosophy, free speech, content moderation and the ethics of AI.",
+            fr: "Étienne Brown est professeur agrégé de philosophie à l'Université d'Ottawa. Ses recherches portent sur la philosophie politique, la liberté d'expression, la modération de contenu et l'éthique de l'IA."
+        };
+
+        function setLanguage(lang) {
+            document.documentElement.setAttribute('lang', lang);
+            document.title = TITLES[lang];
+            document.querySelector('meta[name="description"]').setAttribute('content', DESCRIPTIONS[lang]);
+            document.querySelector('.toggle-btn').setAttribute('aria-label', lang === 'en' ? 'Passer au français' : 'Switch to English');
         }
 
-        // Load saved language preference on page load
-        document.addEventListener('DOMContentLoaded', function() {
-            const savedLang = localStorage.getItem('preferredLang');
-            if (savedLang) {
-                document.documentElement.setAttribute('lang', savedLang);
-                document.title = savedLang === 'en' 
-                    ? 'Étienne Brown — Philosophy' 
-                    : 'Étienne Brown — Philosophie';
-            }
-        });
+        function toggleLanguage() {
+            const lang = document.documentElement.getAttribute('lang') === 'en' ? 'fr' : 'en';
+            setLanguage(lang);
+            try { localStorage.setItem('preferredLang', lang); } catch (e) {}
+        }
+
+        // Use ?lang=fr or ?lang=en if it is in the address, otherwise the saved choice
+        let saved = null;
+        try { saved = localStorage.getItem('preferredLang'); } catch (e) {}
+        const wanted = new URLSearchParams(location.search).get('lang') || saved;
+        if (TITLES[wanted]) setLanguage(wanted);
     </script>
 </body>
 </html>
